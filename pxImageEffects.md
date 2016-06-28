@@ -10,10 +10,14 @@
     pxImageEffects()
                   .dropShadow(shadowUrl)
 
+![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/dropshadow.png)
+
 ## Polaroid 
 
     pxImageEffects()
                   .polaroid(shadowUrl)
+
+![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/polaroid.png)
 
 # Image Example 
 
