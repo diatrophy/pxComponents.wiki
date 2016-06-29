@@ -1,6 +1,4 @@
-# Developing for pxComponents
-
-## Clone the framework and examples
+# Clone the framework and examples
 
     git clone https://github.com/diatrophy/pxComponents.git
 
@@ -10,9 +8,9 @@ The examples and samples live separately from pxComponents and are maintained in
     git checkout gh-pages
     cd examples/px-reference/gallery
 
-## Working with pxComponents
+# Working with pxComponents
 
-### Contents 
+## Contents 
     
     README.md
     animate          // all code related to animating pxComponents
@@ -22,7 +20,7 @@ The examples and samples live separately from pxComponents and are maintained in
     pxMath.js        // commonly used math functions
 
 
-### Hosting locally
+## Hosting locally
 
 Install *http-server*
 
@@ -33,7 +31,7 @@ Host
     cd pxComponents          // Navigate to the pxComponents code base
     http-server -p 8090      // start the local http server
 
-## Working with a sample
+# Working with a sample
 
 All pxComponents samples import pxComponents via a *px.configImport* call. By default they point to the **hosted** framework
 
