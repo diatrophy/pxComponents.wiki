@@ -45,5 +45,8 @@ When working locally, it is recommended to modify the **remote** variable to poi
     var local = "http://localhost:8090/"
 
 
+# Tips
+
+- use the try-catch statement in javascript when debugging errors - especially in promises.
 
 
