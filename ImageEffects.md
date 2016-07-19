@@ -1,20 +1,20 @@
-# pxImageEffects
+# ImageEffects
 
 ## TopShadow
 
-    pxImageEffects()
+    imageEffects()
                   .topShadow(bgDropShadowUrl)
 
 ## Drop Shadow
 
-    pxImageEffects()
+    imageEffects()
                   .dropShadow(shadowUrl)
 
 ![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/dropshadow.png)
 
 ## Polaroid 
 
-    pxImageEffects()
+    imageEffects()
                   .polaroid(shadowUrl)
 
 ![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/polaroid.png)
