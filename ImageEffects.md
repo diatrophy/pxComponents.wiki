@@ -31,7 +31,7 @@
 - bPadding : bottom border size
 - lPadding : left border size
 - rPadding : right border size
-- borderColor : RGBA of the border color
+- borderColor : [RGBA](https://en.wikipedia.org/wiki/RGBA_color_space) of the border color 
 
 ![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/border.png)
 
