@@ -48,5 +48,6 @@ When working locally, it is recommended to modify the **remote** variable to poi
 # Tips
 
 - use the try-catch statement in javascript when debugging errors - especially in promises.
+- use Math.round() when dealing with 2d gfx drawing across components
 
 
