@@ -6,6 +6,8 @@ A Grid can be described as a matrix of uniform sized sectors. Only sectors above
 
 In each sector, a cell is aware of its neighbor. The left/right relationship is easily established by storing the cells in an ordered array. The top/bottom relationship is established by assigning each cell to a bucket, and then correlating theses buckets across rows (as shown in the diagram below).
 
+In the example below both **Action News** and **NBC News** are assigned to Bucket 1, and therefore they know about each other.
+
 ![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/grid/neigborSearch.png)
 
 Across sectors, the same pattern above is employed, but we need run the algorithm over adjoining rows and columns.
