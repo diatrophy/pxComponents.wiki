@@ -24,6 +24,7 @@ At any time there should only be 5 sectors loaded in memory - the current sector
 
 ![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/grid/sectorLoading.png)
 
+# Time Line
 
 ![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/grid/timeLine.png)
 
