@@ -12,10 +12,18 @@ In the example below both **Action News** and **NBC News** are assigned to Bucke
 
 Across sectors, the same pattern above is employed, but we need run the algorithm over adjoining rows and columns.
 
+![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/grid/neigborSearch2.png)
+
 ![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/grid/neigborSearchAcrossSectors.png)
+
+![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/grid/neigborSearchAcrossSectors2.png)
 
 # Sector loading
 
 At any time there should only be 5 sectors loaded in memory - the current sector, top, bottom, left and right. As the user navigates to a new sector, adjoining sectors are loaded dynamically.
 
 ![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/grid/sectorLoading.png)
+
+
+![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/grid/timeLine.png)
+
