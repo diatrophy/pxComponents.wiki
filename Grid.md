@@ -12,13 +12,13 @@ In the example below both **Action News** and **NBC News** are assigned to Bucke
 
 ![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/grid/neigborSearch.png)
 
-Across sectors, the same pattern above is employed, but we need run the algorithm over adjoining rows and columns.
+In the second pass, the logic was updated to account for cells that spanned multiple sectors.
 
 ![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/grid/neigborSearch2.png)
 
-![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/grid/neigborSearchAcrossSectors.png)
+Across sectors, the same pattern above is employed, but we need run the algorithm over adjoining rows and columns.
 
-![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/grid/neigborSearchAcrossSectors2.png)
+![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/grid/neigborSearchAcrossSectors.png)
 
 # Sector loading
 
