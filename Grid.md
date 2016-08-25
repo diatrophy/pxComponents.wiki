@@ -1,4 +1,6 @@
-A Grid can be described as a matrix of uniform sized sectors. Only sectors above and below are visible in the viewport. Cells within a grid can span multiple sectors horizontally. The viewport remains stationary, while the grid is moved. In the current implementation, the grid starts off with 6 sectors, and grows as the user navigates the menu.
+A Grid can be described as a matrix of uniform sized sectors. Each sector is made up of cells, that may or may not reside completely in a sector. Some cells within a sector may span across multiple sectors. A viewport (red dotted rectangle in diagram below) defines what is visible to the users.
+
+In the current implementation, the grid starts off with 6 sectors, and grows as the user navigates the menu. Sectors that a user navigates away from are destroyed and garbage collected.
 
 ![](https://raw.githubusercontent.com/diatrophy/pxComponents/master/docs/images/grid/sectors.png)
 
